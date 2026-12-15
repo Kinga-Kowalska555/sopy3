@@ -33,7 +33,7 @@ void *worker(void *voidArgs)
 {
     argsWorker_t *args = voidArgs;
 
-    // Losowanie mnoznika z zakresu 2-100
+    // Losowanie mnoznika z zakresu 2-100; rand_r(&seed) % (max - min + 1) + min;
     int M = rand_r(&args->seed) % 99 + 2;
 
     printf("M = %d\n", M);
